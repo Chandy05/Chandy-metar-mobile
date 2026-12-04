@@ -3,159 +3,6006 @@
   "features": [
     {
       "type": "Feature",
+      "id": "route_a1",
+      "properties": {
+        "name": "ROUTE A1",
+        "routeCode": "A1",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "ROBKA",
+          "SELKA",
+          "TOPER",
+          "SANOT",
+          "PASAT",
+          "UBL",
+          "BUTRA"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            101.418889,
+            14.178611
+          ],
+          [
+            101.886389,
+            14.338889
+          ],
+          [
+            102.760556,
+            14.635556
+          ],
+          [
+            103.43,
+            14.859444
+          ],
+          [
+            103.790556,
+            14.9575
+          ],
+          [
+            104.865833,
+            15.245278
+          ],
+          [
+            105.596111,
+            15.418333
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_a202",
+      "properties": {
+        "name": "ROUTE A202",
+        "routeCode": "A202",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "RAMEI",
+          "GUROK",
+          "OKENA",
+          "SAV"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.011111,
+            15.044444
+          ],
+          [
+            104.185,
+            16.058056
+          ],
+          [
+            104.425833,
+            16.268889
+          ],
+          [
+            104.765556,
+            16.561667
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_a334",
+      "properties": {
+        "name": "ROUTE A334",
+        "routeCode": "A334",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "HTY",
+          "TAXEB",
+          "PASVA"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.387778,
+            6.934167
+          ],
+          [
+            100.779167,
+            6.778056
+          ],
+          [
+            102.075278,
+            6.258056
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_a457",
+      "properties": {
+        "name": "ROUTE A457",
+        "routeCode": "A457",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "HTY",
+          "TAMOS"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.387778,
+            6.934167
+          ],
+          [
+            100.401944,
+            6.535556
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "route_a464",
-      "properties": { "name": "ROUTE A464", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[100.5961, 13.8936], [102.07, 14.93], [104.87, 15.25]] }
+      "properties": {
+        "name": "ROUTE A464",
+        "routeCode": "A464",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "CMA",
+          "ENBAT",
+          "TOPAS",
+          "BEKOD",
+          "SEMBO",
+          "BKK",
+          "POLAK",
+          "GUTSO",
+          "REGOS",
+          "DIRAX",
+          "TUSPU",
+          "UPNEP",
+          "APOBI",
+          "GUPMO",
+          "RELIP",
+          "PIMER",
+          "HTY",
+          "KARMI"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.961111,
+            18.766111
+          ],
+          [
+            99.167778,
+            18.161389
+          ],
+          [
+            99.399444,
+            17.487778
+          ],
+          [
+            99.776667,
+            16.354722
+          ],
+          [
+            100.263333,
+            14.899722
+          ],
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            100.581667,
+            13.351667
+          ],
+          [
+            100.581667,
+            12.805556
+          ],
+          [
+            100.581667,
+            12.001944
+          ],
+          [
+            100.546667,
+            11.001944
+          ],
+          [
+            100.518889,
+            10.33
+          ],
+          [
+            100.493333,
+            9.703611
+          ],
+          [
+            100.470556,
+            9.029722
+          ],
+          [
+            100.463889,
+            8.836667
+          ],
+          [
+            100.438611,
+            8.075556
+          ],
+          [
+            100.413611,
+            7.5125
+          ],
+          [
+            100.387778,
+            6.934167
+          ],
+          [
+            100.5225,
+            6.494444
+          ]
+        ]
+      }
     },
     {
       "type": "Feature",
-      "id": "route_w1",
-      "properties": { "name": "ROUTE W1", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[100.5961, 13.8936], [99.95, 12.63], [99.36, 10.71], [99.13, 9.13], [98.31, 8.11]] }
+      "id": "route_a581",
+      "properties": {
+        "name": "ROUTE A581",
+        "routeCode": "A581",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BOMAS",
+          "BIGVO",
+          "PUMAM",
+          "CMA",
+          "ADLUS",
+          "NUMDO",
+          "CTR",
+          "PONUK"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.096944,
+            17.384722
+          ],
+          [
+            98.698333,
+            17.475
+          ],
+          [
+            98.833611,
+            18.141944
+          ],
+          [
+            98.961111,
+            18.766111
+          ],
+          [
+            99.222222,
+            19.102778
+          ],
+          [
+            99.567222,
+            19.545278
+          ],
+          [
+            99.883056,
+            19.948889
+          ],
+          [
+            100.385,
+            20.316111
+          ]
+        ]
+      }
     },
     {
       "type": "Feature",
-      "id": "route_w4",
-      "properties": { "name": "ROUTE W4", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[100.5961, 13.8936], [101.67, 12.78], [102.31, 12.27]] }
+      "id": "route_b202",
+      "properties": {
+        "name": "ROUTE B202",
+        "routeCode": "B202",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "UBL",
+          "PAK"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            104.865833,
+            15.245278
+          ],
+          [
+            105.738056,
+            15.196667
+          ]
+        ]
+      }
     },
     {
       "type": "Feature",
-      "id": "route_w5",
-      "properties": { "name": "ROUTE W5", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[98.31, 8.11], [100.39, 6.93]] }
+      "id": "route_b204",
+      "properties": {
+        "name": "ROUTE B204",
+        "routeCode": "B204",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "GOMES",
+          "AGEDO"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.585,
+            13.401667
+          ],
+          [
+            102.360833,
+            13.405278
+          ]
+        ]
+      }
     },
     {
       "type": "Feature",
-      "id": "route_w6",
-      "properties": { "name": "ROUTE W6", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[100.5961, 13.8936], [99.94, 8.54], [100.39, 6.93]] }
+      "id": "route_b205",
+      "properties": {
+        "name": "ROUTE B205",
+        "routeCode": "B205",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "RYN",
+          "OLDIR",
+          "BOKAK"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.678333,
+            12.78
+          ],
+          [
+            102.223611,
+            12.900278
+          ],
+          [
+            102.496389,
+            12.96
+          ]
+        ]
+      }
     },
     {
       "type": "Feature",
-      "id": "route_w7",
-      "properties": { "name": "ROUTE W7", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[100.5961, 13.8936], [100.30, 15.27], [100.28, 16.77]] }
+      "id": "route_b218",
+      "properties": {
+        "name": "ROUTE B218",
+        "routeCode": "B218",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "VTN",
+          "NOGAD",
+          "LOY",
+          "BOVGO",
+          "CMP"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.540556,
+            18.010278
+          ],
+          [
+            102.005833,
+            17.642778
+          ],
+          [
+            101.723056,
+            17.446944
+          ],
+          [
+            101.826389,
+            17.127778
+          ],
+          [
+            101.988889,
+            16.635278
+          ]
+        ]
+      }
     },
     {
       "type": "Feature",
-      "id": "route_w8",
-      "properties": { "name": "ROUTE W8", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[100.2975, 15.2758], [102.1397, 14.9172]] }
+      "id": "route_b346",
+      "properties": {
+        "name": "ROUTE B346",
+        "routeCode": "B346",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "NOBER",
+          "PCB",
+          "UDIKU",
+          "OMGIV",
+          "YAKUA"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            100.668333,
+            15.276667
+          ],
+          [
+            101.196667,
+            16.676111
+          ],
+          [
+            101.331111,
+            17.126389
+          ],
+          [
+            101.378611,
+            17.285833
+          ],
+          [
+            101.514444,
+            17.7375
+          ]
+        ]
+      }
     },
     {
       "type": "Feature",
-      "id": "route_w9",
-      "properties": { "name": "ROUTE W9", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[100.5961, 13.8936], [98.96, 18.76]] }
+      "id": "route_b460",
+      "properties": {
+        "name": "ROUTE B460",
+        "routeCode": "B460",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "KRT",
+          "BODUR",
+          "ROT",
+          "RURAR",
+          "SAV"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.139722,
+            14.917222
+          ],
+          [
+            103.3575,
+            15.814722
+          ],
+          [
+            103.772222,
+            16.116944
+          ],
+          [
+            104.243333,
+            16.328611
+          ],
+          [
+            104.765556,
+            16.561667
+          ]
+        ]
+      }
     },
     {
       "type": "Feature",
-      "id": "route_w10",
-      "properties": { "name": "ROUTE W10", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[102.07, 14.93], [102.78, 16.46], [102.78, 17.38]] }
+      "id": "route_b579",
+      "properties": {
+        "name": "ROUTE B579",
+        "routeCode": "B579",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "PUT",
+          "REBED",
+          "NUTGU",
+          "DALAN"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.306389,
+            8.115278
+          ],
+          [
+            98.626667,
+            7.725556
+          ],
+          [
+            98.838889,
+            7.4675
+          ],
+          [
+            99.655556,
+            6.468889
+          ]
+        ]
+      }
     },
     {
       "type": "Feature",
-      "id": "route_w12",
-      "properties": { "name": "ROUTE W12", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[98.96, 18.76], [99.88, 19.95]] }
+      "id": "route_g331",
+      "properties": {
+        "name": "ROUTE G331",
+        "routeCode": "G331",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "PADET",
+          "DADSA",
+          "SUSID",
+          "PUT"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.288611,
+            10.001944
+          ],
+          [
+            98.296944,
+            9.120278
+          ],
+          [
+            98.302222,
+            8.616389
+          ],
+          [
+            98.306389,
+            8.115278
+          ]
+        ]
+      }
     },
     {
       "type": "Feature",
-      "id": "route_w13",
-      "properties": { "name": "ROUTE W13", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[100.39, 6.93], [101.74, 6.52]] }
-    },
-    {
-      "type": "Feature",
-      "id": "route_w15",
-      "properties": { "name": "ROUTE W15", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[100.5961, 13.8936], [102.78, 17.38]] }
-    },
-    {
-      "type": "Feature",
-      "id": "route_w19",
-      "properties": { "name": "ROUTE W19", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[100.5961, 13.8936], [98.98, 8.09]] }
-    },
-    {
-      "type": "Feature",
-      "id": "route_w21",
-      "properties": { "name": "ROUTE W21", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[100.5961, 13.8936], [100.28, 16.77], [99.88, 19.95]] }
-    },
-    {
-      "type": "Feature",
-      "id": "route_r474",
-      "properties": { "name": "ROUTE R474", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[100.5961, 13.8936], [101.67, 12.78], [102.31, 12.27]] }
-    },
-    {
-      "type": "Feature",
-      "id": "route_w39",
-      "properties": { "name": "ROUTE W39", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[99.13, 9.13], [99.94, 8.54], [100.39, 6.93]] }
-    },
-    {
-      "type": "Feature",
-      "id": "route_w2",
-      "properties": { "name": "ROUTE W2", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[100.5961, 13.8936], [101.00, 12.67], [102.32, 12.28]] }
-    },
-    {
-      "type": "Feature",
-      "id": "route_w3",
-      "properties": { "name": "ROUTE W3", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[100.5961, 13.8936], [99.95, 12.63], [99.13, 9.13]] }
-    },
-    {
-      "type": "Feature",
-      "id": "route_w11",
-      "properties": { "name": "ROUTE W11", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[98.96, 18.76], [100.28, 16.77], [102.78, 16.46]] }
-    },
-    {
-      "type": "Feature",
-      "id": "route_w18",
-      "properties": { "name": "ROUTE W18", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[98.31, 8.11], [100.06, 9.54], [99.13, 9.13]] }
-    },
-    {
-      "type": "Feature",
-      "id": "route_r325",
-      "properties": { "name": "ROUTE R325", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[100.5961, 13.8936], [99.13, 9.13], [98.31, 8.11]] }
+      "id": "route_g458",
+      "properties": {
+        "name": "ROUTE G458",
+        "routeCode": "G458",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "MOTNA",
+          "HOTEL",
+          "UKERA",
+          "MENEX",
+          "APRIL",
+          "IKERA",
+          "STN",
+          "LAMUL",
+          "SAVSA",
+          "PUT"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            100.385,
+            13.186111
+          ],
+          [
+            100.33,
+            13.001667
+          ],
+          [
+            100.019444,
+            12.035278
+          ],
+          [
+            99.761944,
+            11.141944
+          ],
+          [
+            99.718611,
+            11.001944
+          ],
+          [
+            99.258889,
+            9.529444
+          ],
+          [
+            99.134722,
+            9.129444
+          ],
+          [
+            98.868889,
+            8.805
+          ],
+          [
+            98.624722,
+            8.504444
+          ],
+          [
+            98.306389,
+            8.115278
+          ]
+        ]
+      }
     },
     {
       "type": "Feature",
       "id": "route_g463",
-      "properties": { "name": "ROUTE G463", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[100.5961, 13.8936], [100.39, 6.93]] }
+      "properties": {
+        "name": "ROUTE G463",
+        "routeCode": "G463",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "TARED",
+          "BETNO"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            99.524722,
+            14.438889
+          ],
+          [
+            98.208611,
+            15.098333
+          ]
+        ]
+      }
     },
     {
       "type": "Feature",
-      "id": "route_n891",
-      "properties": { "name": "ROUTE N891", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[100.5961, 13.8936], [100.13, 15.67], [98.96, 18.76]] }
+      "id": "route_g473",
+      "properties": {
+        "name": "ROUTE G473",
+        "routeCode": "G473",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "MAKAS",
+          "PSL",
+          "CMP",
+          "UBL"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.496944,
+            16.829722
+          ],
+          [
+            100.291389,
+            16.770278
+          ],
+          [
+            101.988889,
+            16.635278
+          ],
+          [
+            104.865833,
+            15.245278
+          ]
+        ]
+      }
     },
     {
       "type": "Feature",
-      "id": "route_y1",
-      "properties": { "name": "ROUTE Y1", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[98.96, 18.76], [102.78, 17.38]] }
+      "id": "route_g474",
+      "properties": {
+        "name": "ROUTE G474",
+        "routeCode": "G474",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "ANKOS",
+          "DOSBU",
+          "ANREN",
+          "OMURO"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            101.461667,
+            13.883333
+          ],
+          [
+            101.833889,
+            13.877778
+          ],
+          [
+            102.310556,
+            13.87
+          ],
+          [
+            102.766389,
+            13.861944
+          ]
+        ]
+      }
     },
     {
       "type": "Feature",
       "id": "route_l301",
-      "properties": { "name": "ROUTE L301", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[100.5961, 13.8936], [98.00, 13.00]] }
+      "properties": {
+        "name": "ROUTE L301",
+        "routeCode": "L301",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "PASTO",
+          "TANEK"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            99.501944,
+            14.001389
+          ],
+          [
+            98.971944,
+            14.051667
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_l507",
+      "properties": {
+        "name": "ROUTE L507",
+        "routeCode": "L507",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "IGONI",
+          "NUNLI",
+          "LUDVI"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            99.908333,
+            14.4425
+          ],
+          [
+            99.384444,
+            14.8575
+          ],
+          [
+            98.591667,
+            15.480278
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_l515",
+      "properties": {
+        "name": "ROUTE L515",
+        "routeCode": "L515",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "IKULA",
+          "MUDMA",
+          "UPSAB",
+          "PUT"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            97.353889,
+            10.001944
+          ],
+          [
+            97.854167,
+            9.013889
+          ],
+          [
+            98.081111,
+            8.563333
+          ],
+          [
+            98.306389,
+            8.115278
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_l524",
+      "properties": {
+        "name": "ROUTE L524",
+        "routeCode": "L524",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "IBETO",
+          "MIGAR",
+          "NURDA"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            99.496111,
+            14.176667
+          ],
+          [
+            98.985278,
+            14.306389
+          ],
+          [
+            98.556111,
+            14.414167
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_l645",
+      "properties": {
+        "name": "ROUTE L645",
+        "routeCode": "L645",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "PUT",
+          "UBNEN",
+          "SAPAM"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.306389,
+            8.115278
+          ],
+          [
+            97.803333,
+            8.088889
+          ],
+          [
+            97.55,
+            8.076111
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_l759",
+      "properties": {
+        "name": "ROUTE L759",
+        "routeCode": "L759",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "PUT",
+          "SATVA",
+          "ANPAN",
+          "TAVUN"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.306389,
+            8.115278
+          ],
+          [
+            97.965556,
+            8.483889
+          ],
+          [
+            97.622222,
+            8.854444
+          ],
+          [
+            96.553333,
+            10.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_l877",
+      "properties": {
+        "name": "ROUTE L877",
+        "routeCode": "L877",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "MIGAR",
+          "PUMOR"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.985278,
+            14.306389
+          ],
+          [
+            98.73,
+            14.238889
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_l880",
+      "properties": {
+        "name": "ROUTE L880",
+        "routeCode": "L880",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "ANKOS",
+          "DOSBU",
+          "ANREN",
+          "OMURO"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            101.461667,
+            13.883333
+          ],
+          [
+            101.833889,
+            13.877778
+          ],
+          [
+            102.310556,
+            13.87
+          ],
+          [
+            102.766389,
+            13.861944
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_m502",
+      "properties": {
+        "name": "ROUTE M502",
+        "routeCode": "M502",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "BONVO",
+          "AKATO"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            99.768611,
+            13.736111
+          ],
+          [
+            99.171944,
+            13.621111
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_m626",
+      "properties": {
+        "name": "ROUTE M626",
+        "routeCode": "M626",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "EKAVO",
+          "MENEX",
+          "NONEL",
+          "APUSA",
+          "SORTO",
+          "UPNEP",
+          "VALSI",
+          "SUPIN",
+          "IKOGA",
+          "KADAX"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.506944,
+            11.626944
+          ],
+          [
+            99.761944,
+            11.141944
+          ],
+          [
+            99.893611,
+            10.883611
+          ],
+          [
+            100.335278,
+            10.015833
+          ],
+          [
+            100.395,
+            9.898056
+          ],
+          [
+            100.493333,
+            9.703611
+          ],
+          [
+            100.588333,
+            9.518889
+          ],
+          [
+            101.071944,
+            8.576389
+          ],
+          [
+            101.543056,
+            7.659722
+          ],
+          [
+            102.261667,
+            6.267222
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_m633",
+      "properties": {
+        "name": "ROUTE M633",
+        "routeCode": "M633",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "TANEK",
+          "MUBUS",
+          "UGIPA",
+          "OLTUM",
+          "DULEM",
+          "TUPGO"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.971944,
+            14.051667
+          ],
+          [
+            100.728333,
+            13.758333
+          ],
+          [
+            100.8725,
+            13.756667
+          ],
+          [
+            101.832222,
+            13.744167
+          ],
+          [
+            102.233333,
+            13.737778
+          ],
+          [
+            102.655,
+            13.730278
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_m644",
+      "properties": {
+        "name": "ROUTE M644",
+        "routeCode": "M644",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "RYN",
+          "ALUMO",
+          "TONIK",
+          "DUGON",
+          "ABTOK"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.678333,
+            12.78
+          ],
+          [
+            101.856389,
+            10.765
+          ],
+          [
+            101.985278,
+            9.293333
+          ],
+          [
+            102.096944,
+            8.023611
+          ],
+          [
+            102.295556,
+            6.305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_m648",
+      "properties": {
+        "name": "ROUTE M648",
+        "routeCode": "M648",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "UDN",
+          "MUGNO",
+          "BOPNU"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.775,
+            17.384722
+          ],
+          [
+            102.964722,
+            17.851944
+          ],
+          [
+            103.014444,
+            17.973889
+          ]
+        ]
+      }
     },
     {
       "type": "Feature",
       "id": "route_m751",
-      "properties": { "name": "ROUTE M751", "type": "ROUTE" },
-      "geometry": { "type": "LineString", "coordinates": [[100.5961, 13.8936], [99.00, 10.00], [98.00, 6.00]] }
+      "properties": {
+        "name": "ROUTE M751",
+        "routeCode": "M751",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "POLAK",
+          "GUTSO",
+          "REGOS",
+          "IDAGA",
+          "EMELA",
+          "MUBAN",
+          "TIKAL",
+          "GOLUD"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            100.581667,
+            13.351667
+          ],
+          [
+            100.581667,
+            12.805556
+          ],
+          [
+            100.581667,
+            12.001944
+          ],
+          [
+            100.896667,
+            11.001944
+          ],
+          [
+            101.124722,
+            10.213611
+          ],
+          [
+            101.497778,
+            8.911389
+          ],
+          [
+            101.746667,
+            8.038889
+          ],
+          [
+            102.2775,
+            6.285
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_m757",
+      "properties": {
+        "name": "ROUTE M757",
+        "routeCode": "M757",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "KASNI",
+          "ASEKU",
+          "NULBO",
+          "MABKO",
+          "VALSI",
+          "ROBDA",
+          "LOSDA",
+          "OBLEX",
+          "KARMI"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            100.678333,
+            13.080556
+          ],
+          [
+            100.651389,
+            12.051667
+          ],
+          [
+            100.611944,
+            10.488611
+          ],
+          [
+            100.595278,
+            9.8025
+          ],
+          [
+            100.588333,
+            9.518889
+          ],
+          [
+            100.586389,
+            9.432778
+          ],
+          [
+            100.573611,
+            8.898889
+          ],
+          [
+            100.541111,
+            7.496667
+          ],
+          [
+            100.5225,
+            6.494444
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_m769",
+      "properties": {
+        "name": "ROUTE M769",
+        "routeCode": "M769",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "LEBIM",
+          "SURMA",
+          "GOKEX",
+          "DONSI",
+          "SORTO",
+          "PINUN",
+          "RIPMU",
+          "DOXAS",
+          "DANDO",
+          "RIGTO"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            100.473611,
+            13.0875
+          ],
+          [
+            100.4425,
+            11.856111
+          ],
+          [
+            100.428889,
+            11.304167
+          ],
+          [
+            100.400278,
+            10.127222
+          ],
+          [
+            100.395,
+            9.898056
+          ],
+          [
+            100.385,
+            9.473611
+          ],
+          [
+            100.377222,
+            9.147778
+          ],
+          [
+            100.368889,
+            8.7825
+          ],
+          [
+            100.34,
+            7.515
+          ],
+          [
+            100.251111,
+            6.707778
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_m904",
+      "properties": {
+        "name": "ROUTE M904",
+        "routeCode": "M904",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "KIGOB",
+          "BUT",
+          "PIDEL",
+          "DIPUN",
+          "SIRAT",
+          "TONIK",
+          "TIDAR"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            100.851667,
+            13.112778
+          ],
+          [
+            101.000556,
+            12.666667
+          ],
+          [
+            101.087222,
+            12.361944
+          ],
+          [
+            101.169722,
+            12.0825
+          ],
+          [
+            101.611111,
+            10.580556
+          ],
+          [
+            101.985278,
+            9.293333
+          ],
+          [
+            102.833333,
+            6.875
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_n506",
+      "properties": {
+        "name": "ROUTE N506",
+        "routeCode": "N506",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "UGIPA",
+          "GORSI",
+          "GOMES",
+          "BERLU",
+          "BOKAK"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            100.8725,
+            13.756667
+          ],
+          [
+            101.357778,
+            13.515278
+          ],
+          [
+            101.585,
+            13.401667
+          ],
+          [
+            101.938889,
+            13.230556
+          ],
+          [
+            102.496389,
+            12.96
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_n891",
+      "properties": {
+        "name": "ROUTE N891",
+        "routeCode": "N891",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "DOLNI",
+          "RYN",
+          "ANOBO",
+          "BENSA"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            101.18,
+            13.294444
+          ],
+          [
+            101.678333,
+            12.78
+          ],
+          [
+            102.245,
+            11.056389
+          ],
+          [
+            102.441667,
+            10.441944
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_p627",
+      "properties": {
+        "name": "ROUTE P627",
+        "routeCode": "P627",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "PUT",
+          "ANPUB",
+          "RUSET"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.306389,
+            8.115278
+          ],
+          [
+            97.871111,
+            7.861389
+          ],
+          [
+            97.715833,
+            7.771111
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_p629",
+      "properties": {
+        "name": "ROUTE P629",
+        "routeCode": "P629",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "MUBUS",
+          "DOLNI",
+          "NUGPA",
+          "OLDIR",
+          "VAPVU"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            100.728333,
+            13.758333
+          ],
+          [
+            101.18,
+            13.294444
+          ],
+          [
+            101.833056,
+            13.048333
+          ],
+          [
+            102.223611,
+            12.900278
+          ],
+          [
+            102.530278,
+            12.783611
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_p646",
+      "properties": {
+        "name": "ROUTE P646",
+        "routeCode": "P646",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "TARED",
+          "BETNO"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            99.524722,
+            14.438889
+          ],
+          [
+            98.208611,
+            15.098333
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_r201",
+      "properties": {
+        "name": "ROUTE R201",
+        "routeCode": "R201",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "BUT"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            101.000556,
+            12.666667
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_r202",
+      "properties": {
+        "name": "ROUTE R202",
+        "routeCode": "R202",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BIGVO",
+          "PAE",
+          "SUNGO",
+          "NAN"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.698333,
+            17.475
+          ],
+          [
+            100.166111,
+            18.134167
+          ],
+          [
+            100.396111,
+            18.386667
+          ],
+          [
+            100.7825,
+            18.809167
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_r203",
+      "properties": {
+        "name": "ROUTE R203",
+        "routeCode": "R203",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "PUT",
+          "UBNEN",
+          "SAPAM"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.306389,
+            8.115278
+          ],
+          [
+            97.803333,
+            8.088889
+          ],
+          [
+            97.55,
+            8.076111
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_r207",
+      "properties": {
+        "name": "ROUTE R207",
+        "routeCode": "R207",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "SISUK",
+          "MACHI",
+          "LAMUN",
+          "CMA",
+          "MONLO",
+          "IKISU",
+          "BENDY",
+          "NAN",
+          "ANBOK"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.045278,
+            19.801111
+          ],
+          [
+            98.562778,
+            19.218333
+          ],
+          [
+            98.678889,
+            19.086944
+          ],
+          [
+            98.961111,
+            18.766111
+          ],
+          [
+            99.628611,
+            18.783889
+          ],
+          [
+            100.063611,
+            18.794167
+          ],
+          [
+            100.226111,
+            18.797778
+          ],
+          [
+            100.7825,
+            18.809167
+          ],
+          [
+            101.213333,
+            18.609722
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_r215",
+      "properties": {
+        "name": "ROUTE R215",
+        "routeCode": "R215",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "CTR",
+          "DUBEN",
+          "NAN",
+          "TOMIP"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.883056,
+            19.948889
+          ],
+          [
+            100.201944,
+            19.546944
+          ],
+          [
+            100.7825,
+            18.809167
+          ],
+          [
+            101.263333,
+            19.184722
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_r325",
+      "properties": {
+        "name": "ROUTE R325",
+        "routeCode": "R325",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "IKULA",
+          "MUDMA",
+          "UPSAB",
+          "PUT",
+          "URGAD",
+          "OSVIP",
+          "UTHAI",
+          "DUBAX"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            97.353889,
+            10.001944
+          ],
+          [
+            97.854167,
+            9.013889
+          ],
+          [
+            98.081111,
+            8.563333
+          ],
+          [
+            98.306389,
+            8.115278
+          ],
+          [
+            98.675278,
+            7.770833
+          ],
+          [
+            98.735833,
+            7.714722
+          ],
+          [
+            99.496944,
+            7.002222
+          ],
+          [
+            100.126944,
+            6.432222
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_r334",
+      "properties": {
+        "name": "ROUTE R334",
+        "routeCode": "R334",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "RYN",
+          "SAKDA"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.678333,
+            12.78
+          ],
+          [
+            103.0,
+            11.615
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_r345",
+      "properties": {
+        "name": "ROUTE R345",
+        "routeCode": "R345",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "ROT",
+          "GRASO",
+          "PASAT",
+          "PEKBA",
+          "BIDEM"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.772222,
+            16.116944
+          ],
+          [
+            103.787222,
+            15.154722
+          ],
+          [
+            103.790556,
+            14.9575
+          ],
+          [
+            103.7925,
+            14.802222
+          ],
+          [
+            103.797222,
+            14.365
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_r468",
+      "properties": {
+        "name": "ROUTE R468",
+        "routeCode": "R468",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "UGIPA",
+          "GORSI",
+          "GOMES",
+          "BERLU",
+          "BOKAK"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            100.8725,
+            13.756667
+          ],
+          [
+            101.357778,
+            13.515278
+          ],
+          [
+            101.585,
+            13.401667
+          ],
+          [
+            101.938889,
+            13.230556
+          ],
+          [
+            102.496389,
+            12.96
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_r470",
+      "properties": {
+        "name": "ROUTE R470",
+        "routeCode": "R470",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "VTN",
+          "ELNET",
+          "UDN",
+          "POVEX",
+          "DOTUS",
+          "ROT",
+          "ENTEK",
+          "UBL"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.540556,
+            18.010278
+          ],
+          [
+            102.629444,
+            17.773611
+          ],
+          [
+            102.775,
+            17.384722
+          ],
+          [
+            103.091667,
+            16.984722
+          ],
+          [
+            103.458889,
+            16.5175
+          ],
+          [
+            103.772222,
+            16.116944
+          ],
+          [
+            104.173333,
+            15.798611
+          ],
+          [
+            104.865833,
+            15.245278
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_r474",
+      "properties": {
+        "name": "ROUTE R474",
+        "routeCode": "R474",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "ALBOS",
+          "CMP",
+          "LEDER",
+          "VTN"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            101.028333,
+            14.745
+          ],
+          [
+            101.984722,
+            16.636389
+          ],
+          [
+            102.473611,
+            17.845556
+          ],
+          [
+            102.540556,
+            18.010278
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_r575",
+      "properties": {
+        "name": "ROUTE R575",
+        "routeCode": "R575",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "PUT",
+          "ONETI",
+          "RECNO",
+          "MESEM",
+          "SMU",
+          "VININ",
+          "UPNEP",
+          "EMELA",
+          "ANBUX",
+          "ALUMO",
+          "ANOBO",
+          "SAKDA"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.306389,
+            8.115278
+          ],
+          [
+            98.775833,
+            8.299167
+          ],
+          [
+            99.473611,
+            8.573611
+          ],
+          [
+            99.804444,
+            9.121944
+          ],
+          [
+            100.061667,
+            9.546944
+          ],
+          [
+            100.294444,
+            9.631667
+          ],
+          [
+            100.493333,
+            9.703611
+          ],
+          [
+            101.124722,
+            10.213611
+          ],
+          [
+            101.318889,
+            10.360278
+          ],
+          [
+            101.856389,
+            10.765
+          ],
+          [
+            102.245,
+            11.056389
+          ],
+          [
+            103.0,
+            11.615
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_r588",
+      "properties": {
+        "name": "ROUTE R588",
+        "routeCode": "R588",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "PUT",
+          "EMRIT",
+          "KBI",
+          "RELIP",
+          "IDRUK",
+          "SUPIN",
+          "MUBAN",
+          "OSROG",
+          "TONIK",
+          "BASIT"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.306389,
+            8.115278
+          ],
+          [
+            98.811111,
+            8.105833
+          ],
+          [
+            98.9775,
+            8.1075
+          ],
+          [
+            100.438611,
+            8.075556
+          ],
+          [
+            100.920278,
+            8.456667
+          ],
+          [
+            101.071944,
+            8.576389
+          ],
+          [
+            101.497778,
+            8.911389
+          ],
+          [
+            101.575278,
+            8.972222
+          ],
+          [
+            101.985278,
+            9.293333
+          ],
+          [
+            102.352222,
+            9.579722
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w1",
+      "properties": {
+        "name": "ROUTE W1",
+        "routeCode": "W1",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "MALKI",
+          "UBLOD",
+          "KRT",
+          "RAMEI",
+          "RAMBU",
+          "GRASO",
+          "UBL"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            101.198056,
+            14.519722
+          ],
+          [
+            101.436667,
+            14.620833
+          ],
+          [
+            102.139722,
+            14.917222
+          ],
+          [
+            103.011111,
+            15.044444
+          ],
+          [
+            103.388611,
+            15.098333
+          ],
+          [
+            103.787222,
+            15.154722
+          ],
+          [
+            104.865833,
+            15.245278
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w10",
+      "properties": {
+        "name": "ROUTE W10",
+        "routeCode": "W10",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "KPS",
+          "VUTHI",
+          "TL"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.954167,
+            14.165556
+          ],
+          [
+            99.956944,
+            14.835278
+          ],
+          [
+            100.2975,
+            15.275833
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w12",
+      "properties": {
+        "name": "ROUTE W12",
+        "routeCode": "W12",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "CMA",
+          "MONLO",
+          "IKISU",
+          "BENDY",
+          "NAN"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.961111,
+            18.766111
+          ],
+          [
+            99.628611,
+            18.783889
+          ],
+          [
+            100.063611,
+            18.794167
+          ],
+          [
+            100.226111,
+            18.797778
+          ],
+          [
+            100.7825,
+            18.809167
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w13",
+      "properties": {
+        "name": "ROUTE W13",
+        "routeCode": "W13",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "LPN",
+          "OMDIL",
+          "PAE"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.502222,
+            18.276667
+          ],
+          [
+            99.929444,
+            18.185278
+          ],
+          [
+            100.166111,
+            18.134167
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w14",
+      "properties": {
+        "name": "ROUTE W14",
+        "routeCode": "W14",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "PUT",
+          "EPGOT",
+          "TRN",
+          "PADPA",
+          "HTY"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.306389,
+            8.115278
+          ],
+          [
+            98.765278,
+            7.904444
+          ],
+          [
+            99.626111,
+            7.508889
+          ],
+          [
+            99.925556,
+            7.283333
+          ],
+          [
+            100.387778,
+            6.934167
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w15",
+      "properties": {
+        "name": "ROUTE W15",
+        "routeCode": "W15",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "CMA",
+          "MEMAN",
+          "KABMU",
+          "OTBAD",
+          "PAE",
+          "PANKU",
+          "BARCE",
+          "LOY",
+          "SWENI",
+          "ESGIB",
+          "UDN",
+          "GULNO",
+          "SKN"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.961111,
+            18.766111
+          ],
+          [
+            99.316389,
+            18.581111
+          ],
+          [
+            99.546389,
+            18.460833
+          ],
+          [
+            99.939444,
+            18.253889
+          ],
+          [
+            100.166111,
+            18.134167
+          ],
+          [
+            100.935,
+            17.343056
+          ],
+          [
+            101.205278,
+            17.379167
+          ],
+          [
+            101.723056,
+            17.446944
+          ],
+          [
+            101.984167,
+            17.431944
+          ],
+          [
+            102.253889,
+            17.416111
+          ],
+          [
+            102.775,
+            17.384722
+          ],
+          [
+            103.293056,
+            17.320833
+          ],
+          [
+            104.136667,
+            17.214167
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w16",
+      "properties": {
+        "name": "ROUTE W16",
+        "routeCode": "W16",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "PANKU",
+          "CMP",
+          "ONUVI",
+          "KKN"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.935,
+            17.343056
+          ],
+          [
+            101.988889,
+            16.635278
+          ],
+          [
+            102.448611,
+            16.541111
+          ],
+          [
+            102.788056,
+            16.470833
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w17",
+      "properties": {
+        "name": "ROUTE W17",
+        "routeCode": "W17",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "RAN",
+          "TOGIM",
+          "STN",
+          "EMVEL",
+          "ELREM",
+          "HTY"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.583889,
+            9.778611
+          ],
+          [
+            98.863333,
+            9.449722
+          ],
+          [
+            99.134722,
+            9.129444
+          ],
+          [
+            99.356111,
+            8.743889
+          ],
+          [
+            100.101944,
+            7.437778
+          ],
+          [
+            100.387778,
+            6.934167
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w19",
+      "properties": {
+        "name": "ROUTE W19",
+        "routeCode": "W19",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "POLAK",
+          "GUTSO",
+          "REGOS",
+          "DIRAX",
+          "TUSPU",
+          "UPNEP",
+          "ROBDA",
+          "IDRUK",
+          "ADNEP",
+          "NUBKA",
+          "NTW"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            100.581667,
+            13.351667
+          ],
+          [
+            100.581667,
+            12.805556
+          ],
+          [
+            100.581667,
+            12.001944
+          ],
+          [
+            100.546667,
+            11.001944
+          ],
+          [
+            100.518889,
+            10.33
+          ],
+          [
+            100.493333,
+            9.703611
+          ],
+          [
+            100.586389,
+            9.432778
+          ],
+          [
+            100.920278,
+            8.456667
+          ],
+          [
+            101.055,
+            8.062222
+          ],
+          [
+            101.573889,
+            6.909444
+          ],
+          [
+            101.745,
+            6.527222
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w20",
+      "properties": {
+        "name": "ROUTE W20",
+        "routeCode": "W20",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "CMA",
+          "ADLUS",
+          "NUMDO",
+          "CTR"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.961111,
+            18.766111
+          ],
+          [
+            99.222222,
+            19.102778
+          ],
+          [
+            99.567222,
+            19.545278
+          ],
+          [
+            99.883056,
+            19.948889
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w21",
+      "properties": {
+        "name": "ROUTE W21",
+        "routeCode": "W21",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "NOBER",
+          "CMP",
+          "SURGU",
+          "UDN"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            100.668333,
+            15.276667
+          ],
+          [
+            101.988889,
+            16.635278
+          ],
+          [
+            102.402222,
+            17.032778
+          ],
+          [
+            102.775,
+            17.384722
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w22",
+      "properties": {
+        "name": "ROUTE W22",
+        "routeCode": "W22",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "PSL",
+          "NIROP",
+          "IDKOR",
+          "PAE",
+          "IKISU",
+          "BENVI",
+          "CTR"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.291389,
+            16.770278
+          ],
+          [
+            100.245556,
+            17.270556
+          ],
+          [
+            100.211944,
+            17.636111
+          ],
+          [
+            100.166111,
+            18.134167
+          ],
+          [
+            100.063611,
+            18.794167
+          ],
+          [
+            99.961389,
+            19.451944
+          ],
+          [
+            99.883056,
+            19.948889
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w23",
+      "properties": {
+        "name": "ROUTE W23",
+        "routeCode": "W23",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "PSL",
+          "POLOB",
+          "PIVUT",
+          "VENAG",
+          "LPN"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.291389,
+            16.770278
+          ],
+          [
+            100.057778,
+            17.219167
+          ],
+          [
+            99.764722,
+            17.778889
+          ],
+          [
+            99.699444,
+            17.903056
+          ],
+          [
+            99.502222,
+            18.276667
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w24",
+      "properties": {
+        "name": "ROUTE W24",
+        "routeCode": "W24",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "STN",
+          "IDNAR",
+          "BITEN",
+          "TRN"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.134722,
+            9.129444
+          ],
+          [
+            99.256667,
+            8.728889
+          ],
+          [
+            99.341389,
+            8.449722
+          ],
+          [
+            99.626111,
+            7.508889
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w25",
+      "properties": {
+        "name": "ROUTE W25",
+        "routeCode": "W25",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "THS",
+          "IBUBU",
+          "PAE",
+          "SUNGO",
+          "NAN"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.821944,
+            17.235278
+          ],
+          [
+            100.06,
+            17.857778
+          ],
+          [
+            100.166111,
+            18.134167
+          ],
+          [
+            100.396111,
+            18.386667
+          ],
+          [
+            100.7825,
+            18.809167
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w26",
+      "properties": {
+        "name": "ROUTE W26",
+        "routeCode": "W26",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "MST",
+          "KADAV",
+          "TK",
+          "IGPOP",
+          "PSL",
+          "GOKON",
+          "PCB",
+          "CMP"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.541667,
+            16.697778
+          ],
+          [
+            98.894722,
+            16.798333
+          ],
+          [
+            99.252222,
+            16.899444
+          ],
+          [
+            99.785556,
+            16.833889
+          ],
+          [
+            100.291389,
+            16.770278
+          ],
+          [
+            100.809444,
+            16.716944
+          ],
+          [
+            101.196667,
+            16.676111
+          ],
+          [
+            101.988889,
+            16.635278
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w27",
+      "properties": {
+        "name": "ROUTE W27",
+        "routeCode": "W27",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "PSL",
+          "REMER",
+          "OMGIV",
+          "RIBDO",
+          "LOY"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.291389,
+            16.770278
+          ],
+          [
+            100.758611,
+            16.993056
+          ],
+          [
+            101.378611,
+            17.285833
+          ],
+          [
+            101.488333,
+            17.337222
+          ],
+          [
+            101.723056,
+            17.446944
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w28",
+      "properties": {
+        "name": "ROUTE W28",
+        "routeCode": "W28",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "STN",
+          "SEGRA",
+          "NKS",
+          "ENVON",
+          "HTY"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.134722,
+            9.129444
+          ],
+          [
+            99.475278,
+            8.883333
+          ],
+          [
+            99.946944,
+            8.541667
+          ],
+          [
+            100.235,
+            7.4925
+          ],
+          [
+            100.387778,
+            6.934167
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w29",
+      "properties": {
+        "name": "ROUTE W29",
+        "routeCode": "W29",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "PSL",
+          "GOSTA",
+          "UTTAR",
+          "NAN",
+          "DUBEN",
+          "CTR"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.291389,
+            16.770278
+          ],
+          [
+            100.375,
+            17.265833
+          ],
+          [
+            100.451667,
+            17.718056
+          ],
+          [
+            100.7825,
+            18.809167
+          ],
+          [
+            100.201944,
+            19.546944
+          ],
+          [
+            99.883056,
+            19.948889
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w31",
+      "properties": {
+        "name": "ROUTE W31",
+        "routeCode": "W31",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "SUPOJ",
+          "EGUBO",
+          "UKERA",
+          "HHN",
+          "HOTEL",
+          "BKK"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.205556,
+            10.278333
+          ],
+          [
+            100.080556,
+            11.477222
+          ],
+          [
+            100.019444,
+            12.035278
+          ],
+          [
+            99.951111,
+            12.634444
+          ],
+          [
+            100.33,
+            13.001667
+          ],
+          [
+            100.596111,
+            13.893611
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w32",
+      "properties": {
+        "name": "ROUTE W32",
+        "routeCode": "W32",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "REGOS",
+          "GOKEX",
+          "SUPOJ",
+          "ENRAG",
+          "SMU",
+          "DORNA",
+          "ADLAL",
+          "VEGNA",
+          "STN",
+          "TEDOS",
+          "TAVAT",
+          "NULMA",
+          "LUXIR",
+          "SARER",
+          "KBI",
+          "TUNRA",
+          "TRN"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.581667,
+            12.001944
+          ],
+          [
+            100.428889,
+            11.304167
+          ],
+          [
+            100.205556,
+            10.278333
+          ],
+          [
+            100.158611,
+            10.039722
+          ],
+          [
+            100.061667,
+            9.546944
+          ],
+          [
+            99.770556,
+            9.416389
+          ],
+          [
+            99.518333,
+            9.302778
+          ],
+          [
+            99.380833,
+            9.240833
+          ],
+          [
+            99.134722,
+            9.129444
+          ],
+          [
+            99.085278,
+            8.809444
+          ],
+          [
+            99.071111,
+            8.715833
+          ],
+          [
+            99.041111,
+            8.521667
+          ],
+          [
+            99.033333,
+            8.471944
+          ],
+          [
+            99.015833,
+            8.3575
+          ],
+          [
+            98.9775,
+            8.1075
+          ],
+          [
+            99.318056,
+            7.793611
+          ],
+          [
+            99.626111,
+            7.508889
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w33",
+      "properties": {
+        "name": "ROUTE W33",
+        "routeCode": "W33",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "PUT",
+          "ONETI",
+          "RECNO",
+          "MESEM",
+          "SMU",
+          "VININ",
+          "UPNEP",
+          "MABKO",
+          "SURIX",
+          "TRT",
+          "RYN"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.306389,
+            8.115278
+          ],
+          [
+            98.775833,
+            8.299167
+          ],
+          [
+            99.473611,
+            8.573611
+          ],
+          [
+            99.804444,
+            9.121944
+          ],
+          [
+            100.061667,
+            9.546944
+          ],
+          [
+            100.294444,
+            9.631667
+          ],
+          [
+            100.493333,
+            9.703611
+          ],
+          [
+            100.595278,
+            9.8025
+          ],
+          [
+            101.8375,
+            10.999722
+          ],
+          [
+            102.313889,
+            12.274444
+          ],
+          [
+            101.678333,
+            12.78
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w34",
+      "properties": {
+        "name": "ROUTE W34",
+        "routeCode": "W34",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "MENEX",
+          "CPN",
+          "RAN",
+          "IGEVI",
+          "PUT"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.761944,
+            11.141944
+          ],
+          [
+            99.365556,
+            10.711111
+          ],
+          [
+            98.583889,
+            9.778611
+          ],
+          [
+            98.388889,
+            8.611111
+          ],
+          [
+            98.306389,
+            8.115278
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w35",
+      "properties": {
+        "name": "ROUTE W35",
+        "routeCode": "W35",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "UPNEP",
+          "PINUN",
+          "PAGLU",
+          "NKS",
+          "TRN"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.493333,
+            9.703611
+          ],
+          [
+            100.385,
+            9.473611
+          ],
+          [
+            100.285833,
+            9.263611
+          ],
+          [
+            99.946944,
+            8.541667
+          ],
+          [
+            99.626111,
+            7.508889
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w36",
+      "properties": {
+        "name": "ROUTE W36",
+        "routeCode": "W36",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "CMA",
+          "LAMUN",
+          "MACHI",
+          "DOMKA",
+          "1919N09754E"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.961111,
+            18.766111
+          ],
+          [
+            98.678889,
+            19.086944
+          ],
+          [
+            98.562778,
+            19.218333
+          ],
+          [
+            98.433889,
+            19.238611
+          ],
+          [
+            97.912222,
+            19.319722
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w38",
+      "properties": {
+        "name": "ROUTE W38",
+        "routeCode": "W38",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "RAMEI",
+          "BRM",
+          "ANKID",
+          "ROT"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.011111,
+            15.044444
+          ],
+          [
+            103.258889,
+            15.239444
+          ],
+          [
+            103.515833,
+            15.680278
+          ],
+          [
+            103.772222,
+            16.116944
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w39",
+      "properties": {
+        "name": "ROUTE W39",
+        "routeCode": "W39",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "NOBER",
+          "PCB",
+          "DUBOL",
+          "LOY"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.668333,
+            15.276667
+          ],
+          [
+            101.196667,
+            16.676111
+          ],
+          [
+            101.531667,
+            17.167778
+          ],
+          [
+            101.723056,
+            17.446944
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w4",
+      "properties": {
+        "name": "ROUTE W4",
+        "routeCode": "W4",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "UDN",
+          "POVEX",
+          "DOTUS",
+          "ROT",
+          "ENTEK",
+          "UBL"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.775,
+            17.384722
+          ],
+          [
+            103.091667,
+            16.984722
+          ],
+          [
+            103.458889,
+            16.5175
+          ],
+          [
+            103.772222,
+            16.116944
+          ],
+          [
+            104.173333,
+            15.798611
+          ],
+          [
+            104.865833,
+            15.245278
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w40",
+      "properties": {
+        "name": "ROUTE W40",
+        "routeCode": "W40",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "PAE",
+          "AIZAK",
+          "PCB"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.166111,
+            18.134167
+          ],
+          [
+            100.344444,
+            17.883889
+          ],
+          [
+            101.196667,
+            16.676111
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w42",
+      "properties": {
+        "name": "ROUTE W42",
+        "routeCode": "W42",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "MENEX",
+          "EGUBO",
+          "UPVIL",
+          "SURMA",
+          "REGOS",
+          "ASEKU",
+          "PIDEL",
+          "ALEMI",
+          "RYN",
+          "RUPTA",
+          "NUGPA",
+          "BERLU",
+          "DULEM",
+          "ANREN",
+          "XIKMA",
+          "TOPER",
+          "PAKRI",
+          "RAMEI"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.761944,
+            11.141944
+          ],
+          [
+            100.080556,
+            11.477222
+          ],
+          [
+            100.239167,
+            11.643333
+          ],
+          [
+            100.4425,
+            11.856111
+          ],
+          [
+            100.581667,
+            12.001944
+          ],
+          [
+            100.651389,
+            12.051667
+          ],
+          [
+            101.087222,
+            12.361944
+          ],
+          [
+            101.433333,
+            12.607222
+          ],
+          [
+            101.678333,
+            12.78
+          ],
+          [
+            101.7925,
+            12.9775
+          ],
+          [
+            101.833056,
+            13.048333
+          ],
+          [
+            101.938889,
+            13.230556
+          ],
+          [
+            102.233333,
+            13.737778
+          ],
+          [
+            102.310556,
+            13.87
+          ],
+          [
+            102.607222,
+            14.376667
+          ],
+          [
+            102.760556,
+            14.635556
+          ],
+          [
+            102.9025,
+            14.867222
+          ],
+          [
+            103.011111,
+            15.044444
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w43",
+      "properties": {
+        "name": "ROUTE W43",
+        "routeCode": "W43",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "CMP",
+          "OKENA"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.984722,
+            16.636389
+          ],
+          [
+            104.425833,
+            16.268889
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w44",
+      "properties": {
+        "name": "ROUTE W44",
+        "routeCode": "W44",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "NTW",
+          "ERVES",
+          "BET"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.745,
+            6.527222
+          ],
+          [
+            101.481389,
+            6.202222
+          ],
+          [
+            101.144167,
+            5.785556
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w5",
+      "properties": {
+        "name": "ROUTE W5",
+        "routeCode": "W5",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "UDN",
+          "ANPUS",
+          "ALGIT",
+          "KKN",
+          "SEDNO",
+          "ROT",
+          "ENTEK",
+          "UBL"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.775,
+            17.384722
+          ],
+          [
+            102.780833,
+            16.966667
+          ],
+          [
+            102.781944,
+            16.883333
+          ],
+          [
+            102.788056,
+            16.470833
+          ],
+          [
+            103.285278,
+            16.2925
+          ],
+          [
+            103.772222,
+            16.116944
+          ],
+          [
+            104.173333,
+            15.798611
+          ],
+          [
+            104.865833,
+            15.245278
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w6",
+      "properties": {
+        "name": "ROUTE W6",
+        "routeCode": "W6",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "KRT",
+          "EMRUT",
+          "KKN",
+          "AKRET",
+          "SKN",
+          "NKP"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.139722,
+            14.917222
+          ],
+          [
+            102.5925,
+            16.005556
+          ],
+          [
+            102.788056,
+            16.470833
+          ],
+          [
+            103.148889,
+            16.671111
+          ],
+          [
+            104.136667,
+            17.214167
+          ],
+          [
+            104.638333,
+            17.388333
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w7",
+      "properties": {
+        "name": "ROUTE W7",
+        "routeCode": "W7",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "CMA",
+          "PUMAM",
+          "BIGVO",
+          "VEGRA",
+          "MST"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.961111,
+            18.766111
+          ],
+          [
+            98.833611,
+            18.141944
+          ],
+          [
+            98.698333,
+            17.475
+          ],
+          [
+            98.614722,
+            17.059167
+          ],
+          [
+            98.541667,
+            16.697778
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w8",
+      "properties": {
+        "name": "ROUTE W8",
+        "routeCode": "W8",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "TL",
+          "KRT"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2975,
+            15.275833
+          ],
+          [
+            102.139722,
+            14.917222
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w9",
+      "properties": {
+        "name": "ROUTE W9",
+        "routeCode": "W9",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "1919N09754E",
+          "BOKIB",
+          "VISES",
+          "CMA",
+          "PANTA",
+          "IGNAX",
+          "SARIM",
+          "PIBIK",
+          "PSL",
+          "PEBLI",
+          "TL",
+          "BKK"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            97.912222,
+            19.319722
+          ],
+          [
+            98.373611,
+            19.076111
+          ],
+          [
+            98.577222,
+            18.969722
+          ],
+          [
+            98.961111,
+            18.766111
+          ],
+          [
+            99.321389,
+            18.230833
+          ],
+          [
+            99.560833,
+            17.862222
+          ],
+          [
+            99.793611,
+            17.508333
+          ],
+          [
+            100.007778,
+            17.191667
+          ],
+          [
+            100.291389,
+            16.770278
+          ],
+          [
+            100.293333,
+            16.268333
+          ],
+          [
+            100.2975,
+            15.275833
+          ],
+          [
+            100.596111,
+            13.893611
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w94",
+      "properties": {
+        "name": "ROUTE W94",
+        "routeCode": "W94",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "NKS",
+          "GUPMO"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.946944,
+            8.541667
+          ],
+          [
+            100.463889,
+            8.836667
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_w99",
+      "properties": {
+        "name": "ROUTE W99",
+        "routeCode": "W99",
+        "category": "CONV",
+        "type": "ROUTE",
+        "waypoints": [
+          "SMU",
+          "OLBAG",
+          "APUSA",
+          "DONSI",
+          "TUSPU"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.061667,
+            9.546944
+          ],
+          [
+            100.314444,
+            9.980278
+          ],
+          [
+            100.335278,
+            10.015833
+          ],
+          [
+            100.400278,
+            10.127222
+          ],
+          [
+            100.518889,
+            10.33
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y1",
+      "properties": {
+        "name": "ROUTE Y1",
+        "routeCode": "Y1",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "UDN",
+          "TERCO",
+          "UBLOD",
+          "PIPOB"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.775,
+            17.384722
+          ],
+          [
+            102.552222,
+            16.930556
+          ],
+          [
+            101.436667,
+            14.620833
+          ],
+          [
+            101.320556,
+            14.376667
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y10",
+      "properties": {
+        "name": "ROUTE Y10",
+        "routeCode": "Y10",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "OBLEX",
+          "HTY"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.541111,
+            7.496667
+          ],
+          [
+            100.387778,
+            6.934167
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y11",
+      "properties": {
+        "name": "ROUTE Y11",
+        "routeCode": "Y11",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "KIGOB",
+          "BUT",
+          "PIDEL",
+          "NOMEP",
+          "ANBUX",
+          "OSROG",
+          "TIKAL",
+          "PASVA"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.851667,
+            13.112778
+          ],
+          [
+            101.000556,
+            12.666667
+          ],
+          [
+            101.087222,
+            12.361944
+          ],
+          [
+            101.081667,
+            11.641667
+          ],
+          [
+            101.318889,
+            10.360278
+          ],
+          [
+            101.575278,
+            8.972222
+          ],
+          [
+            101.746667,
+            8.038889
+          ],
+          [
+            102.075278,
+            6.258056
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y12",
+      "properties": {
+        "name": "ROUTE Y12",
+        "routeCode": "Y12",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "DOLNI",
+          "ALEMI",
+          "ALUMO"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.18,
+            13.294444
+          ],
+          [
+            101.433333,
+            12.607222
+          ],
+          [
+            101.856389,
+            10.765
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y13",
+      "properties": {
+        "name": "ROUTE Y13",
+        "routeCode": "Y13",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "PIPOB",
+          "RUKSA",
+          "PAKRI",
+          "GRASO"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            101.320556,
+            14.376667
+          ],
+          [
+            101.92,
+            14.564167
+          ],
+          [
+            102.9025,
+            14.867222
+          ],
+          [
+            103.787222,
+            15.154722
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y14",
+      "properties": {
+        "name": "ROUTE Y14",
+        "routeCode": "Y14",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "SELKA",
+          "KRT"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.886389,
+            14.338889
+          ],
+          [
+            102.139722,
+            14.917222
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y15",
+      "properties": {
+        "name": "ROUTE Y15",
+        "routeCode": "Y15",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "SANOT",
+          "GRASO",
+          "GUROK"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.43,
+            14.859444
+          ],
+          [
+            103.787222,
+            15.154722
+          ],
+          [
+            104.185,
+            16.058056
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y16",
+      "properties": {
+        "name": "ROUTE Y16",
+        "routeCode": "Y16",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "UPKUP",
+          "LIPLI",
+          "XIKMA",
+          "PEKBA",
+          "BUTRA"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            101.448611,
+            14.064722
+          ],
+          [
+            101.965556,
+            14.174444
+          ],
+          [
+            102.607222,
+            14.376667
+          ],
+          [
+            103.7925,
+            14.802222
+          ],
+          [
+            105.596111,
+            15.418333
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y17",
+      "properties": {
+        "name": "ROUTE Y17",
+        "routeCode": "Y17",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "SMU",
+          "OLBAG",
+          "APUSA",
+          "DONSI"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.061667,
+            9.546944
+          ],
+          [
+            100.314444,
+            9.980278
+          ],
+          [
+            100.335278,
+            10.015833
+          ],
+          [
+            100.400278,
+            10.127222
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y18",
+      "properties": {
+        "name": "ROUTE Y18",
+        "routeCode": "Y18",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "HTY",
+          "KENNE",
+          "TONUV",
+          "PETAC",
+          "BET"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.387778,
+            6.934167
+          ],
+          [
+            100.692222,
+            6.727778
+          ],
+          [
+            101.190833,
+            6.388611
+          ],
+          [
+            101.329167,
+            6.294444
+          ],
+          [
+            101.144167,
+            5.785556
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y19",
+      "properties": {
+        "name": "ROUTE Y19",
+        "routeCode": "Y19",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "PT",
+          "LERNI",
+          "PETAC",
+          "BET"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.148056,
+            6.788333
+          ],
+          [
+            101.271667,
+            6.451667
+          ],
+          [
+            101.329167,
+            6.294444
+          ],
+          [
+            101.144167,
+            5.785556
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y2",
+      "properties": {
+        "name": "ROUTE Y2",
+        "routeCode": "Y2",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "KKN",
+          "NEMTE",
+          "UBLOD",
+          "PIPOB"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.788056,
+            16.470833
+          ],
+          [
+            102.486944,
+            16.0625
+          ],
+          [
+            101.436667,
+            14.620833
+          ],
+          [
+            101.320556,
+            14.376667
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y20",
+      "properties": {
+        "name": "ROUTE Y20",
+        "routeCode": "Y20",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "MALKI",
+          "UBLOD",
+          "KRT",
+          "RAMEI",
+          "RAMBU",
+          "GRASO",
+          "UBL"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            101.198056,
+            14.519722
+          ],
+          [
+            101.436667,
+            14.620833
+          ],
+          [
+            102.139722,
+            14.917222
+          ],
+          [
+            103.011111,
+            15.044444
+          ],
+          [
+            103.388611,
+            15.098333
+          ],
+          [
+            103.787222,
+            15.154722
+          ],
+          [
+            104.865833,
+            15.245278
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y21",
+      "properties": {
+        "name": "ROUTE Y21",
+        "routeCode": "Y21",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "UDN",
+          "POVEX",
+          "DOTUS",
+          "ROT",
+          "ENTEK",
+          "UBL"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.775,
+            17.384722
+          ],
+          [
+            103.091667,
+            16.984722
+          ],
+          [
+            103.458889,
+            16.5175
+          ],
+          [
+            103.772222,
+            16.116944
+          ],
+          [
+            104.173333,
+            15.798611
+          ],
+          [
+            104.865833,
+            15.245278
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y22",
+      "properties": {
+        "name": "ROUTE Y22",
+        "routeCode": "Y22",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "UDN",
+          "ANPUS",
+          "ALGIT",
+          "KKN",
+          "SEDNO",
+          "ROT",
+          "ENTEK",
+          "UBL"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.775,
+            17.384722
+          ],
+          [
+            102.780833,
+            16.966667
+          ],
+          [
+            102.781944,
+            16.883333
+          ],
+          [
+            102.788056,
+            16.470833
+          ],
+          [
+            103.285278,
+            16.2925
+          ],
+          [
+            103.772222,
+            16.116944
+          ],
+          [
+            104.173333,
+            15.798611
+          ],
+          [
+            104.865833,
+            15.245278
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y23",
+      "properties": {
+        "name": "ROUTE Y23",
+        "routeCode": "Y23",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "KRT",
+          "EMRUT",
+          "KKN",
+          "AKRET",
+          "SKN",
+          "NKP"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.139722,
+            14.917222
+          ],
+          [
+            102.5925,
+            16.005556
+          ],
+          [
+            102.788056,
+            16.470833
+          ],
+          [
+            103.148889,
+            16.671111
+          ],
+          [
+            104.136667,
+            17.214167
+          ],
+          [
+            104.638333,
+            17.388333
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y24",
+      "properties": {
+        "name": "ROUTE Y24",
+        "routeCode": "Y24",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "IKOGA",
+          "PASVA"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.543056,
+            7.659722
+          ],
+          [
+            102.075278,
+            6.258056
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y25",
+      "properties": {
+        "name": "ROUTE Y25",
+        "routeCode": "Y25",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "TONIK",
+          "PASVA"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.985278,
+            9.293333
+          ],
+          [
+            102.075278,
+            6.258056
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y26",
+      "properties": {
+        "name": "ROUTE Y26",
+        "routeCode": "Y26",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "OLVUK",
+          "UPMUT",
+          "ELDAL",
+          "NUVLU",
+          "BEBUV",
+          "MARNI",
+          "CMA"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            100.211111,
+            14.657778
+          ],
+          [
+            100.093333,
+            15.011944
+          ],
+          [
+            99.644167,
+            16.351667
+          ],
+          [
+            99.527778,
+            16.696111
+          ],
+          [
+            99.270278,
+            17.453611
+          ],
+          [
+            99.096944,
+            18.143333
+          ],
+          [
+            98.961111,
+            18.766111
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y27",
+      "properties": {
+        "name": "ROUTE Y27",
+        "routeCode": "Y27",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "RIVDU",
+          "UGUVO",
+          "OVLEN",
+          "PAKMO",
+          "PIBAN",
+          "POLOB",
+          "IBUBU",
+          "IKISU",
+          "DUBEN",
+          "PONUK"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            100.338611,
+            14.71
+          ],
+          [
+            100.194722,
+            15.143056
+          ],
+          [
+            99.919167,
+            15.967778
+          ],
+          [
+            99.948889,
+            16.336944
+          ],
+          [
+            99.955,
+            16.387222
+          ],
+          [
+            100.057778,
+            17.219167
+          ],
+          [
+            100.06,
+            17.857778
+          ],
+          [
+            100.063611,
+            18.794167
+          ],
+          [
+            100.201944,
+            19.546944
+          ],
+          [
+            100.385,
+            20.316111
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y28",
+      "properties": {
+        "name": "ROUTE Y28",
+        "routeCode": "Y28",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "DUBEN",
+          "BENDY",
+          "PSL",
+          "PEBLI",
+          "TL",
+          "BKK"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.201944,
+            19.546944
+          ],
+          [
+            100.226111,
+            18.797778
+          ],
+          [
+            100.291389,
+            16.770278
+          ],
+          [
+            100.293333,
+            16.268333
+          ],
+          [
+            100.2975,
+            15.275833
+          ],
+          [
+            100.596111,
+            13.893611
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y29",
+      "properties": {
+        "name": "ROUTE Y29",
+        "routeCode": "Y29",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "PIBAN",
+          "PSL"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.955,
+            16.387222
+          ],
+          [
+            100.291389,
+            16.770278
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y3",
+      "properties": {
+        "name": "ROUTE Y3",
+        "routeCode": "Y3",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "MENEX",
+          "DORNA",
+          "TEDOS",
+          "MONBU",
+          "PUT"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.761944,
+            11.141944
+          ],
+          [
+            99.770556,
+            9.416389
+          ],
+          [
+            99.085278,
+            8.809444
+          ],
+          [
+            98.682222,
+            8.449722
+          ],
+          [
+            98.306389,
+            8.115278
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y30",
+      "properties": {
+        "name": "ROUTE Y30",
+        "routeCode": "Y30",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "NUVLU",
+          "URGUM",
+          "MST"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.527778,
+            16.696111
+          ],
+          [
+            98.889444,
+            16.698333
+          ],
+          [
+            98.541667,
+            16.697778
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y31",
+      "properties": {
+        "name": "ROUTE Y31",
+        "routeCode": "Y31",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "LOY",
+          "ANLUR",
+          "UDIKU",
+          "GOKON",
+          "PEBLI"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.723056,
+            17.446944
+          ],
+          [
+            101.451389,
+            17.225
+          ],
+          [
+            101.331111,
+            17.126389
+          ],
+          [
+            100.809444,
+            16.716944
+          ],
+          [
+            100.293333,
+            16.268333
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y32",
+      "properties": {
+        "name": "ROUTE Y32",
+        "routeCode": "Y32",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "ELDAL",
+          "KIMET"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.644167,
+            16.351667
+          ],
+          [
+            99.741389,
+            16.824444
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y33",
+      "properties": {
+        "name": "ROUTE Y33",
+        "routeCode": "Y33",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BEBUV",
+          "IBIRI"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.270278,
+            17.453611
+          ],
+          [
+            99.388056,
+            17.873056
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y34",
+      "properties": {
+        "name": "ROUTE Y34",
+        "routeCode": "Y34",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "POLOB",
+          "IDKOR"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.057778,
+            17.219167
+          ],
+          [
+            100.211944,
+            17.636111
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y35",
+      "properties": {
+        "name": "ROUTE Y35",
+        "routeCode": "Y35",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "LOY",
+          "YAKUA"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.723056,
+            17.446944
+          ],
+          [
+            101.514444,
+            17.7375
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y36",
+      "properties": {
+        "name": "ROUTE Y36",
+        "routeCode": "Y36",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "CMA",
+          "IGUDA",
+          "TOMIP"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.961111,
+            18.766111
+          ],
+          [
+            99.392222,
+            18.846389
+          ],
+          [
+            101.263333,
+            19.184722
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y37",
+      "properties": {
+        "name": "ROUTE Y37",
+        "routeCode": "Y37",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "ELDAL",
+          "TORAN",
+          "MST"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.644167,
+            16.351667
+          ],
+          [
+            98.871944,
+            16.594722
+          ],
+          [
+            98.541667,
+            16.697778
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y4",
+      "properties": {
+        "name": "ROUTE Y4",
+        "routeCode": "Y4",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "NONEL",
+          "SMU",
+          "MESEM",
+          "RECNO",
+          "BITEN",
+          "OSPEX",
+          "KBI"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.893611,
+            10.883611
+          ],
+          [
+            100.061667,
+            9.546944
+          ],
+          [
+            99.804444,
+            9.121944
+          ],
+          [
+            99.473611,
+            8.573611
+          ],
+          [
+            99.341389,
+            8.449722
+          ],
+          [
+            99.221944,
+            8.3375
+          ],
+          [
+            98.9775,
+            8.1075
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y5",
+      "properties": {
+        "name": "ROUTE Y5",
+        "routeCode": "Y5",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "PUT",
+          "IGEVI",
+          "ANDAX",
+          "NOMEK",
+          "CPN",
+          "MENEX",
+          "EGUBO",
+          "UPVIL",
+          "SURMA"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.306389,
+            8.115278
+          ],
+          [
+            98.388889,
+            8.611111
+          ],
+          [
+            98.595833,
+            9.078056
+          ],
+          [
+            98.809722,
+            9.567778
+          ],
+          [
+            99.365556,
+            10.711111
+          ],
+          [
+            99.761944,
+            11.141944
+          ],
+          [
+            100.080556,
+            11.477222
+          ],
+          [
+            100.239167,
+            11.643333
+          ],
+          [
+            100.4425,
+            11.856111
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y7",
+      "properties": {
+        "name": "ROUTE Y7",
+        "routeCode": "Y7",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "CMA",
+          "PANTA",
+          "KEXIL",
+          "IGPOP",
+          "PAKMO",
+          "TL",
+          "BKK"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.961111,
+            18.766111
+          ],
+          [
+            99.321389,
+            18.230833
+          ],
+          [
+            99.498333,
+            17.701111
+          ],
+          [
+            99.785556,
+            16.833889
+          ],
+          [
+            99.948889,
+            16.336944
+          ],
+          [
+            100.2975,
+            15.275833
+          ],
+          [
+            100.596111,
+            13.893611
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y8",
+      "properties": {
+        "name": "ROUTE Y8",
+        "routeCode": "Y8",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "BKK",
+          "MOTNA",
+          "SABIS",
+          "VANKO",
+          "BUXEL",
+          "MENEX",
+          "IKERA",
+          "STN",
+          "LAMUL",
+          "SAVSA",
+          "PUT"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.596111,
+            13.893611
+          ],
+          [
+            100.385,
+            13.186111
+          ],
+          [
+            100.190278,
+            12.999722
+          ],
+          [
+            99.760556,
+            12.586389
+          ],
+          [
+            99.761111,
+            11.728333
+          ],
+          [
+            99.761944,
+            11.141944
+          ],
+          [
+            99.258889,
+            9.529444
+          ],
+          [
+            99.134722,
+            9.129444
+          ],
+          [
+            98.868889,
+            8.805
+          ],
+          [
+            98.624722,
+            8.504444
+          ],
+          [
+            98.306389,
+            8.115278
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y9",
+      "properties": {
+        "name": "ROUTE Y9",
+        "routeCode": "Y9",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "DANDO",
+          "HTY"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.34,
+            7.515
+          ],
+          [
+            100.387778,
+            6.934167
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y93",
+      "properties": {
+        "name": "ROUTE Y93",
+        "routeCode": "Y93",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "AKVUG",
+          "OTGOL",
+          "DORNA",
+          "SMU"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.371944,
+            9.063611
+          ],
+          [
+            99.546667,
+            9.218333
+          ],
+          [
+            99.770556,
+            9.416389
+          ],
+          [
+            100.061667,
+            9.546944
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y94",
+      "properties": {
+        "name": "ROUTE Y94",
+        "routeCode": "Y94",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "NKS",
+          "DOXAS",
+          "LOSDA"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.946944,
+            8.541667
+          ],
+          [
+            100.368889,
+            8.7825
+          ],
+          [
+            100.573611,
+            8.898889
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y95",
+      "properties": {
+        "name": "ROUTE Y95",
+        "routeCode": "Y95",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "SMU",
+          "RUMVA",
+          "PAGLU",
+          "RIPMU",
+          "APOBI",
+          "LOSDA",
+          "IDRUK",
+          "IKOGA"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.061667,
+            9.546944
+          ],
+          [
+            100.266667,
+            9.288056
+          ],
+          [
+            100.285833,
+            9.263611
+          ],
+          [
+            100.377222,
+            9.147778
+          ],
+          [
+            100.470556,
+            9.029722
+          ],
+          [
+            100.573611,
+            8.898889
+          ],
+          [
+            100.920278,
+            8.456667
+          ],
+          [
+            101.543056,
+            7.659722
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y96",
+      "properties": {
+        "name": "ROUTE Y96",
+        "routeCode": "Y96",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "GOKEX",
+          "OLSEL",
+          "UPVIL",
+          "EMTIX"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.428889,
+            11.304167
+          ],
+          [
+            100.280278,
+            11.569722
+          ],
+          [
+            100.239167,
+            11.643333
+          ],
+          [
+            100.137222,
+            11.825278
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y98",
+      "properties": {
+        "name": "ROUTE Y98",
+        "routeCode": "Y98",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "NONEL",
+          "OLSEL",
+          "SURMA",
+          "LEBIM",
+          "BKK"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.893611,
+            10.883611
+          ],
+          [
+            100.280278,
+            11.569722
+          ],
+          [
+            100.4425,
+            11.856111
+          ],
+          [
+            100.473611,
+            13.0875
+          ],
+          [
+            100.596111,
+            13.893611
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route_y99",
+      "properties": {
+        "name": "ROUTE Y99",
+        "routeCode": "Y99",
+        "category": "RNAV",
+        "type": "ROUTE",
+        "waypoints": [
+          "PUT",
+          "EMRIT",
+          "KBI",
+          "OSPEX",
+          "BITEN",
+          "EMVEL",
+          "AKVUG",
+          "VEGNA",
+          "NIXET",
+          "NONEL",
+          "EGUBO",
+          "EMTIX",
+          "HOTEL",
+          "MOTNA",
+          "BKK"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.306389,
+            8.115278
+          ],
+          [
+            98.811111,
+            8.105833
+          ],
+          [
+            98.9775,
+            8.1075
+          ],
+          [
+            99.221944,
+            8.3375
+          ],
+          [
+            99.341389,
+            8.449722
+          ],
+          [
+            99.356111,
+            8.743889
+          ],
+          [
+            99.371944,
+            9.063611
+          ],
+          [
+            99.380833,
+            9.240833
+          ],
+          [
+            99.436944,
+            9.421389
+          ],
+          [
+            99.893611,
+            10.883611
+          ],
+          [
+            100.080556,
+            11.477222
+          ],
+          [
+            100.137222,
+            11.825278
+          ],
+          [
+            100.33,
+            13.001667
+          ],
+          [
+            100.385,
+            13.186111
+          ],
+          [
+            100.596111,
+            13.893611
+          ]
+        ]
+      }
     }
   ]
 }

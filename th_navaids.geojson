@@ -1,0 +1,784 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "navaid_bkk",
+      "properties": {
+        "id": "BKK",
+        "name": "BKK (BANGKOK DVOR/DME)",
+        "station": "BANGKOK DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "117.7MHZ (CH 124X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.596194,
+          13.893556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_bet",
+      "properties": {
+        "id": "BET",
+        "name": "BET (BETONG DVOR/DME)",
+        "station": "BETONG DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "113.1MHZ (CH 78X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.144069,
+          5.785467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_brm",
+      "properties": {
+        "id": "BRM",
+        "name": "BRM (BURI RAM DVOR/DME)",
+        "station": "BURI RAM DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "117.2MHZ (CH 119X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.258778,
+          15.239556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_cma",
+      "properties": {
+        "id": "CMA",
+        "name": "CMA (CHIANG MAI DVOR/DME)",
+        "station": "CHIANG MAI DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "116.9MHZ (CH 116X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.961222,
+          18.766139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_ctr",
+      "properties": {
+        "id": "CTR",
+        "name": "CTR (CHIANG RAI DVOR/DME)",
+        "station": "CHIANG RAI DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "116.5MHZ (CH 112X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.883139,
+          19.948861
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_cmp",
+      "properties": {
+        "id": "CMP",
+        "name": "CMP (CHUM PHAE DVOR/DME)",
+        "station": "CHUM PHAE DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "112.9MHZ (CH 76X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.988889,
+          16.635278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_cpn",
+      "properties": {
+        "id": "CPN",
+        "name": "CPN (CHUM PHON DVOR/DME)",
+        "station": "CHUM PHON DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "110MHZ (CH 37X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.365564,
+          10.711169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_hty",
+      "properties": {
+        "id": "HTY",
+        "name": "HTY (HAT YAI DVOR/DME)",
+        "station": "HAT YAI DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "115.3MHZ (CH 100X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.387908,
+          6.934097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_hhn",
+      "properties": {
+        "id": "HHN",
+        "name": "HHN (HUA HIN DVOR/DME)",
+        "station": "HUA HIN DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "113.3MHZ (CH 80X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.951175,
+          12.634456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_kps",
+      "properties": {
+        "id": "KPS",
+        "name": "KPS (KAMPHAENG SAEN DVOR/DME)",
+        "station": "KAMPHAENG SAEN DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "114.5MHZ (CH 92X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.954167,
+          14.165556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_kkn",
+      "properties": {
+        "id": "KKN",
+        "name": "KKN (KHON KAEN DVOR/DME)",
+        "station": "KHON KAEN DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "114.9MHZ (CH 96X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.788,
+          16.470917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_krt",
+      "properties": {
+        "id": "KRT",
+        "name": "KRT (KHORAT DVOR/DME)",
+        "station": "KHORAT DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "113.7MHZ (CH 84X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.139806,
+          14.917306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_kbi",
+      "properties": {
+        "id": "KBI",
+        "name": "KBI (KRABI DVOR/DME)",
+        "station": "KRABI DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "111MHZ (CH 47X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.977519,
+          8.107553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_lpn",
+      "properties": {
+        "id": "LPN",
+        "name": "LPN (LAMPANG DVOR/DME)",
+        "station": "LAMPANG DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "114.7MHZ (CH 94X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.502333,
+          18.276639
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_loy",
+      "properties": {
+        "id": "LOY",
+        "name": "LOY (LOEI DVOR/DME)",
+        "station": "LOEI DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "115.9MHZ (CH 106X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.723111,
+          17.447056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_mhs",
+      "properties": {
+        "id": "MHS",
+        "name": "MHS (MAE HONG SON DVOR/DME)",
+        "station": "MAE HONG SON DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "115.5MHZ (CH 102X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          97.912111,
+          19.31975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_mst",
+      "properties": {
+        "id": "MST",
+        "name": "MST (MAE SOT DVOR/DME)",
+        "station": "MAE SOT DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "116.7MHZ (CH 114X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.541583,
+          16.697806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_nkp",
+      "properties": {
+        "id": "NKP",
+        "name": "NKP (NAKHON PHANOM DVOR/DME)",
+        "station": "NAKHON PHANOM DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "111.6MHZ (CH 53X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.638361,
+          17.388306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_nks",
+      "properties": {
+        "id": "NKS",
+        "name": "NKS (NAKHON SI THAMMARAT DVOR/DME)",
+        "station": "NAKHON SI THAMMARAT DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "117.4MHZ (CH 121X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.946853,
+          8.541653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_nan",
+      "properties": {
+        "id": "NAN",
+        "name": "NAN (NAN DVOR/DME)",
+        "station": "NAN DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "115.7MHZ (CH 104X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.782611,
+          18.809111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_ntw",
+      "properties": {
+        "id": "NTW",
+        "name": "NTW (NARATHIWAT DVOR/DME)",
+        "station": "NARATHIWAT DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "116.3MHZ (CH 110X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.745133,
+          6.527289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_pt",
+      "properties": {
+        "id": "PT",
+        "name": "PT (PATTANI NDB)",
+        "station": "PATTANI NDB",
+        "type": "NAVAID",
+        "navaidType": "NDB",
+        "freq": "201KHZ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.147919,
+          6.788458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_pcb",
+      "properties": {
+        "id": "PCB",
+        "name": "PCB (PHETCHABUN DVOR/DME)",
+        "station": "PHETCHABUN DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "115.4MHZ (CH 101X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.196639,
+          16.676
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_psl",
+      "properties": {
+        "id": "PSL",
+        "name": "PSL (PHITSANULOK DVOR/DME)",
+        "station": "PHITSANULOK DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "114.1MHZ (CH 88X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.291389,
+          16.770361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_pae",
+      "properties": {
+        "id": "PAE",
+        "name": "PAE (PHRAE DVOR/DME)",
+        "station": "PHRAE DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "111.8MHZ (CH 55X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.16625,
+          18.134139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_put",
+      "properties": {
+        "id": "PUT",
+        "name": "PUT (PHUKET DVOR/DME)",
+        "station": "PHUKET DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "116.9MHZ (CH 116X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.306303,
+          8.115231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_ran",
+      "properties": {
+        "id": "RAN",
+        "name": "RAN (RANONG DVOR/DME)",
+        "station": "RANONG DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "113.4MHZ (CH 81X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.583919,
+          9.778661
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_ryn",
+      "properties": {
+        "id": "RYN",
+        "name": "RYN (RAYONG DVOR/DME)",
+        "station": "RAYONG DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "112.5MHZ (CH 72X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.67825,
+          12.780083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_rot",
+      "properties": {
+        "id": "ROT",
+        "name": "ROT (ROI-ET DVOR/DME)",
+        "station": "ROI-ET DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "111.2MHZ (CH 49X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.772083,
+          16.116833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_skn",
+      "properties": {
+        "id": "SKN",
+        "name": "SKN (SAKON NAKHON DVOR/DME)",
+        "station": "SAKON NAKHON DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "114.2MHZ (CH 89X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.136778,
+          17.214111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_skl",
+      "properties": {
+        "id": "SKL",
+        "name": "SKL (SONGKHLA DVOR/DME)",
+        "station": "SONGKHLA DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "113.5MHZ (CH 82X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.604197,
+          7.188792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_smu",
+      "properties": {
+        "id": "SMU",
+        "name": "SMU (SAMUI DVOR/DME)",
+        "station": "SAMUI DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "117.6MHZ (CH 123X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.061742,
+          9.547075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_stn",
+      "properties": {
+        "id": "STN",
+        "name": "STN (SURAT THANI DVOR/DME)",
+        "station": "SURAT THANI DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "110.6MHZ (CH 43X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.134747,
+          9.129511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_ths",
+      "properties": {
+        "id": "THS",
+        "name": "THS (SUKHOTHAI NDB)",
+        "station": "SUKHOTHAI NDB",
+        "type": "NAVAID",
+        "navaidType": "NDB",
+        "freq": "292KHZ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.822028,
+          17.235222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_tl",
+      "properties": {
+        "id": "TL",
+        "name": "TL (TAKHLI NDB)",
+        "station": "TAKHLI NDB",
+        "type": "NAVAID",
+        "navaidType": "NDB",
+        "freq": "350KHZ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.297531,
+          15.275958
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_tk",
+      "properties": {
+        "id": "TK",
+        "name": "TK (TAK NDB)",
+        "station": "TAK NDB",
+        "type": "NAVAID",
+        "navaidType": "NDB",
+        "freq": "332KHZ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.252222,
+          16.8995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_trn",
+      "properties": {
+        "id": "TRN",
+        "name": "TRN (TRANG DVOR/DME)",
+        "station": "TRANG DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "116.6MHZ (CH 113X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.626019,
+          7.508936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_trt",
+      "properties": {
+        "id": "TRT",
+        "name": "TRT (TRAT NDB)",
+        "station": "TRAT NDB",
+        "type": "NAVAID",
+        "navaidType": "NDB",
+        "freq": "384KHZ (CH 36X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.313911,
+          12.274472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_ubl",
+      "properties": {
+        "id": "UBL",
+        "name": "UBL (UBON DVOR/DME)",
+        "station": "UBON DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "112.7MHZ (CH 74X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.865889,
+          15.245194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_udn",
+      "properties": {
+        "id": "UDN",
+        "name": "UDN (UDON DVOR/DME)",
+        "station": "UDON DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "114.3MHZ (CH 90X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.774944,
+          17.384778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navaid_but",
+      "properties": {
+        "id": "BUT",
+        "name": "BUT (U-TAPAO DVOR/DME)",
+        "station": "U-TAPAO DVOR/DME",
+        "type": "NAVAID",
+        "navaidType": "VOR/DME",
+        "freq": "110.8MHZ (CH 45X)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.000475,
+          12.666672
+        ]
+      }
+    }
+  ]
+}
